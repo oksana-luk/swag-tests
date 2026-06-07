@@ -1,6 +1,7 @@
-import { test, expect } from '../products.test';
+import { test, expect } from '@playwright/test';
 
+test.describe('Test group', () => {
   test('seed', async ({ page }) => {
-    // const page = listPage;
+    // your test here
   });
-
+});
