@@ -15,6 +15,11 @@ test.describe('Cart UI and Visual Validation', () => {
     const checkoutButton = page.locator('button#checkout');
 
     // 4.1 Verify cart badge updates correctly
+    // ensure we are on the inventory page and elements are ready
+    await page.goto('/inventory.html');
+    await expect(page).toHaveURL(/inventory\.html/);
+    await expect(addBackpack).toBeVisible();
+
     await expect(cartBadge).toHaveCount(0);
 
     await addBackpack.click();
